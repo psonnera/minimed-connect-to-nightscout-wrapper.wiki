@@ -10,6 +10,10 @@ This issue is due to the fact that Medtronic probably blacklisted Heroku and won
 
 Installing this app on a Raspberry Pi allows the system to pull data from a private IP (your home Wi-Fi for example) that is not blacklisted. Make sure only one device is enabled, and **make sure mmconnect is disabled in Heroku**.
 
+This is how to find it and remove it from ENABLE.
+
+<img src="./img/Raspi31.png" style="zoom:80%;" />
+
 </br>
 
 ## What do you need
@@ -43,11 +47,11 @@ Your Raspberry will boot directly in terminal mode.
 
 Place the SD card in the Raspberry Pi.
 
-<img src="./img/PI00.jpg" style="zoom:50%;" />
+<img src="./img/PI00.jpg" style="zoom:30%;" />
 
 Place the Raspberry Pi in its case.
 
-<img src="./img/PI01.jpg" style="zoom:40%;" />
+<img src="./img/PI01.jpg" style="zoom:30%;" />
 
 Add the HDMI and USB cables, connect them to the keyboard and screen (mind the USB plug, keyboard/mouse is the middle one).
 

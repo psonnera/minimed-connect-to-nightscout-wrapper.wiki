@@ -258,7 +258,7 @@ If you need to unplug your Raspberry it is strongly recommended that you shut do
 
 `sudo shutdown` 
 
-If you stop receiving data, reboot the dice with the command: `sudo reboot` 
+If you stop receiving data, reboot the device with the command: `sudo reboot` 
 
 </br>
 

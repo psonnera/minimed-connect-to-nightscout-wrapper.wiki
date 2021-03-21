@@ -61,7 +61,7 @@ Connect the USB charger plug to power it up and wait for the full graphic interf
 
 Click next through the following screens, use the Tab key to change selections and Space to select.
 
-Set your keyboard is necessary, change the default password to something you'll remember, for example `Nightscout`, Next, Next, you can Skip network if you wish to connect it later, Skip software update if you don't want to do it (not mandatory), and finally Done! 
+Set your keyboard is necessary, change the default password to something you'll remember (make it simple so that you'll manage to type it with a different language keyboard), for example `Nightscout`, Next, Next, you can Skip network if you wish to connect it later, Skip software update if you don't want to do it (not mandatory), and finally Done! 
 
 Press simultaneously Ctrl-Alt-T to open a terminal window.
 
@@ -133,14 +133,19 @@ You can also continue with your phone (not recommended during the installation p
 
 ## Install Git and clone the project
 
+**This is optional**  
 In the terminal enter the command `sudo apt-get update`
 
 <img src="./img/Raspi14.png" style="zoom:90%;" />
 
+**This is optional**  
 Then update your device with `sudo apt-get dist-upgrade`.
 
 <img src="./img/Raspi21.png" style="zoom:90%;" />
 
+------
+
+**All mandatory starting from here**  
 Then `sudo apt install git`
 
 <img src="./img/Raspi15.png" style="zoom:90%;" />

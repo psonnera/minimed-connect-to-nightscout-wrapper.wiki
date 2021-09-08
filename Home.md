@@ -2,6 +2,12 @@
 
 </br>
 
+NOTE: This has been successfully tested for non-US CareLink servers and failed with 770/780G pumps.
+
+Consider using an easier solution like a [private xDrip+ version](https://github.com/benceszasz/xDripCareLinkFollower/releases).
+
+</br>
+
 ## Why would you want to do this?
 
 You have a fully functional [Nightscout](https://nightscout.github.io/) account getting [CGM data from CareLink](https://nightscout.github.io/uploader/setup/#medtronic-carelink) and you're having trouble or a complete loss of CGM data even if you still can see them in the [CareLink](https://carelink.minimed.eu/app/login) site.
